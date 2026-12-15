@@ -114,7 +114,7 @@ Done when: the three screenshots have been looked at; 0 remote requests, 0 conso
 
 ## Explain hook
 
-Each open item carries an explain button that copies `Use spell-it-out on sync item <id>: <title>`. Pasted to the coordinator, it runs `spell-it-out` on that item; that skill's own gate decides, so an item with no mechanism behind it gets a chat answer and no `mechanism`. A delivered page's path goes back on the item as `mechanism`, which is what turns the button into the glyph. The button stays a clipboard copy while the helper runs: the helper carries answers to an item's AI owners, and this request goes to the coordinator.
+Each open item carries an explain button that copies `Use spell-it-out on sync item <id>: <title>`. Pasted to the coordinator, it runs `spell-it-out` on that item; that skill's own gate decides, so an item with no mechanism behind it gets a chat answer and no `mechanism`. The page goes back on the item through the events table's `spell-it-out` row, its copy's path as `mechanism`, which is what turns the button into the glyph. The button stays a clipboard copy while the helper runs: the helper carries answers to an item's AI owners, and this request goes to the coordinator.
 
 ## Design record
 
